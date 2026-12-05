@@ -1,6 +1,13 @@
 # Eslin ProteoForge AI
 
+<<<<<<< HEAD
 **From Protein Structure to Drug Discovery.**
+=======
+![Eslin ProteoForge AI - CADD Workflow](assets/images/proteoforge-banner.png)
+
+
+**From Protein Structure to Drug Discovery**
+>>>>>>> b04d116 (Remove payment and Razorpay integration)
 
 An Ubuntu-based, Python command-line toolkit for computational drug discovery (CADD), protein structure preparation, binding-pocket analysis, ligand preparation, molecular docking, protein–ligand interaction analysis, and preliminary ADME screening.
 

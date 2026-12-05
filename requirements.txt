@@ -10,3 +10,7 @@ openpyxl
 rdkit
 requests
 scipy
+fastapi
+uvicorn
+razorpay
+python-dotenv
