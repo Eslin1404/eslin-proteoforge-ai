@@ -1,0 +1,15 @@
+PROJECT NAME: Eslin ProteoForge AI
+
+DEVELOPER: Eslin
+
+TAGLINE:
+From Protein Structure to Drug Discovery.
+
+DESCRIPTION:
+An integrated computational drug-discovery platform for protein
+structure retrieval, protein quality assessment, protein preparation,
+binding-pocket analysis, compound retrieval, compound cleaning,
+ligand preparation, molecular docking, protein-ligand interaction
+analysis, ADME screening, and automated report generation.
+
+PLATFORM: Ubuntu Linux

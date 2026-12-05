@@ -1,0 +1,12 @@
+biopython
+gemmi
+meeko
+numpy
+openmm
+pandas
+pdbfixer
+python-docx
+openpyxl
+rdkit
+requests
+scipy
