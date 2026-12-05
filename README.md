@@ -126,6 +126,10 @@ Your actual local directory contents may evolve as the project develops.
 
 Suggestions, bug reports, and scientific workflow feedback are welcome through GitHub Issues. When reporting a problem, include the operating system, Python version, the command or workflow stage, and a reproducible error message. Do not upload private research data, credentials, or sensitive files.
 
+## License
+
+This project is licensed under the **MIT License**. Anyone may use, copy, modify, distribute, and use the software commercially, subject to the conditions in the [LICENSE](LICENSE) file. The copyright and licence notice must be retained in copies or substantial portions of the software.
+
 ## Developer
 
 **Eslin**  
