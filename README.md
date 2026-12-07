@@ -1,79 +1,102 @@
 # Eslin ProteoForge AI
-## Python-Based CADD and Computational Drug Discovery Toolkit
 
-![Eslin ProteoForge AI computational drug discovery workflow](Eslin%20ProteoForge%20AI%20CADD%20Workflow.png)
+<p align="center">
+  <strong>Computational Drug Discovery • Computer-Aided Drug Design • Bioinformatics</strong>
+</p>
 
-**Eslin ProteoForge AI** is a Python-based computational drug discovery and computer-aided drug design (CADD) toolkit. It brings together protein target identification, protein structure retrieval and preparation, binding-pocket analysis, small-molecule retrieval from PubChem, ligand preparation, molecular docking, protein–ligand interaction analysis, preliminary ADME screening, and research report generation.
+<p align="center">
+  <a href="https://github.com/Eslin1404/eslin-proteoforge-ai/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Eslin1404/eslin-proteoforge-ai?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/Eslin1404/eslin-proteoforge-ai/network/members"><img alt="GitHub forks" src="https://img.shields.io/github/forks/Eslin1404/eslin-proteoforge-ai?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/Eslin1404/eslin-proteoforge-ai/blob/main/LICENSE"><img alt="MIT License" src="https://img.shields.io/github/license/Eslin1404/eslin-proteoforge-ai?style=for-the-badge"></a>
+  <a href="https://github.com/Eslin1404/eslin-proteoforge-ai/issues"><img alt="GitHub issues" src="https://img.shields.io/github/issues/Eslin1404/eslin-proteoforge-ai?style=for-the-badge"></a>
+</p>
 
-**Project:** Eslin ProteoForge AI  
-**Developer:** Eslin  
-**Platform:** Ubuntu Linux  
-**Language:** Python  
-**Repository:** [Eslin1404/eslin-proteoforge-ai](https://github.com/Eslin1404/eslin-proteoforge-ai)
+<p align="center">
+  <img src="assets/images/proteoforge-banner.png" alt="Eslin ProteoForge AI computational drug discovery workflow" width="100%">
+</p>
 
-> **Research and education software:** ProteoForge AI provides computational workflows and predictions. Docking scores, predicted poses, interaction analyses, and physicochemical or ADME estimates are not experimental proof of binding, efficacy, safety, or clinical suitability. Expert interpretation and experimental validation are required.
+<p align="center">
+  <em>From Protein Structure to Drug Discovery.</em>
+</p>
+
+**Eslin ProteoForge AI** is a Python-based research toolkit for computational drug discovery and computer-aided drug design (CADD). Its workflow brings together protein target identification, structure retrieval and preparation, binding-pocket analysis, compound retrieval, ligand preparation, molecular docking, protein–ligand interaction analysis, preliminary ADME screening, and report generation.
+
+**Developer:** Eslin · **Primary platform:** Ubuntu Linux · **Language:** Python
+
+> **Research-use notice:** This software provides computational analyses and estimates. Docking scores, predicted poses, interaction patterns, and ADME or drug-likeness estimates are not experimental evidence of binding, efficacy, safety, or clinical suitability. Results require scientific review and appropriate experimental validation.
 
 ---
 
-## What is Eslin ProteoForge AI?
+## Navigation
 
-Eslin ProteoForge AI is an open-source-style research software project focused on **computer-aided drug design (CADD)**, **structure-based drug design (SBDD)**, **bioinformatics**, and **cheminformatics**. It is intended to help students and researchers organize common computational stages involved in exploring protein–small-molecule interactions.
+- [Overview](#overview)
+- [Workflow](#workflow)
+- [Features](#features)
+- [Technology](#technology)
+- [Installation](#installation)
+- [Run the application](#run-the-application)
+- [Repository layout](#repository-layout)
+- [Scientific limitations](#scientific-limitations)
+- [Contributing](#contributing)
+- [Citation](#citation)
+- [License](#license)
 
-The application uses a modular Python command-line workflow. Users can run individual stages or start the complete workflow through the main controller.
+## Overview
 
-## Main computational drug discovery workflow
+ProteoForge AI is designed to organize common stages of structure-based drug discovery in a modular Python command-line application. Users can run an individual workflow stage or launch the complete sequence through the main controller.
 
-| Stage | Workflow module | Purpose |
-|---|---|---|
-| 1 | Target identification | Identify a protein target for a study |
-| 2 | Protein structure retrieval | Retrieve a protein structure for analysis |
-| 3 | Protein quality assessment | Inspect structural quality before downstream processing |
-| 4 | Protein preparation | Prepare a protein structure for computational analysis |
-| 5 | Binding-pocket detection and analysis | Detect and characterize potential binding pockets |
-| 6 | Compound retrieval | Retrieve small molecules, including PubChem compounds |
-| 7 | Compound cleaning | Standardize and validate compound structures |
+The project is intended for bioinformatics learners, cheminformatics students, and computational drug-discovery researchers. It is a research software project, not a clinically validated drug-selection system.
+
+## Workflow
+
+| Stage | Analysis | Purpose |
+|---:|---|---|
+| 1 | Target identification | Identify a protein target for investigation |
+| 2 | Protein structure retrieval | Retrieve a structure for downstream analysis |
+| 3 | Protein quality assessment | Inspect structural quality and potential issues |
+| 4 | Protein preparation | Prepare the selected protein structure |
+| 5 | Binding-pocket analysis | Detect and characterize potential binding pockets |
+| 6 | Compound retrieval | Retrieve small molecules, including PubChem records |
+| 7 | Compound cleaning | Validate and standardize molecular structures |
 | 8 | Ligand preparation | Prepare ligand structures for docking |
-| 9 | Molecular docking | Estimate possible protein–ligand poses and docking scores |
-| 10 | Protein–ligand interaction analysis | Examine contacts in predicted complexes |
-| 11 | ADME prediction | Perform preliminary drug-likeness and ADME screening |
-| 12 | Final report generation | Organize computational results into reports |
+| 9 | Molecular docking | Generate candidate poses and computational scores |
+| 10 | Interaction analysis | Examine contacts in predicted protein–ligand complexes |
+| 11 | ADME screening | Perform preliminary drug-likeness and ADME assessment |
+| 12 | Report generation | Organize computational findings into reports |
 
-The workflow can be started with:
+## Features
 
-```bash
-python backend/main.py
-```
-
-## Main features
-
-- Protein target identification
-- Protein structure retrieval and quality assessment
-- Protein structure preparation
-- Binding-site and binding-pocket detection
-- Pocket environment and residue analysis
+- Protein target identification and structure retrieval
+- Protein structure quality assessment and preparation
+- Binding-site, pocket-environment, and residue analysis
 - PubChem small-molecule retrieval
-- Compound cleaning and molecular standardization
+- Compound validation and standardization
 - Ligand preparation for molecular docking
 - AutoDock Vina docking workflow
-- Protein–ligand interaction analysis
-- Comparative interaction analysis
+- Protein–ligand and comparative interaction analysis
 - Preliminary ADME and drug-likeness screening
-- Computational result and report generation
+- Computational report generation
 
-## Technologies and scientific resources
+## Technology
 
-- **Python** — application and workflow logic
-- **RDKit** — cheminformatics and molecular structure processing
-- **AutoDock Vina** — molecular docking
-- **Meeko** — ligand preparation for docking
-- **Open Babel** — molecular file conversion and preparation
-- **PDBFixer** — protein structure preparation
-- **Biopython** — biological sequence and structure handling
-- **Gemmi** — macromolecular structure handling
-- **NumPy, SciPy, and pandas** — scientific computing and data handling
-- **PubChem** — small-molecule compound information
+| Tool or resource | Role |
+|---|---|
+| Python | Workflow and application logic |
+| RDKit | Molecular structure processing and cheminformatics |
+| AutoDock Vina | Molecular docking |
+| Meeko | Ligand preparation for docking |
+| Open Babel | Molecular format conversion |
+| PDBFixer | Protein structure preparation |
+| Biopython | Sequence and structural bioinformatics |
+| Gemmi | Macromolecular structure handling |
+| NumPy, SciPy, pandas | Scientific and tabular data processing |
+| PubChem | Small-molecule information and compound records |
 
-## Installation on Ubuntu
+Some tools, including AutoDock Vina and Open Babel, may need to be installed separately at the operating-system level.
+
+## Installation
+
+These instructions describe a basic Ubuntu setup. Exact system dependencies can vary by Ubuntu and Python version.
 
 ### 1. Clone the repository
 
@@ -82,7 +105,7 @@ git clone https://github.com/Eslin1404/eslin-proteoforge-ai.git
 cd eslin-proteoforge-ai
 ```
 
-### 2. Create and activate a virtual environment
+### 2. Create a virtual environment
 
 ```bash
 python3 -m venv protein_env
@@ -93,74 +116,79 @@ source protein_env/bin/activate
 
 ```bash
 python -m pip install --upgrade pip
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
 
-Some scientific tools may require separate system-level installation and configuration depending on the Ubuntu version and hardware.
+### 4. Install external command-line tools
 
-### 4. Run ProteoForge AI
+Install and configure the required external scientific tools for your operating system. Confirm that the executables required by the workflow are available on your `PATH` before running the corresponding stages.
+
+## Run the application
+
+Start the workflow menu from the repository root:
 
 ```bash
 python backend/main.py
 ```
 
-## Repository structure
+Select an individual workflow stage from the menu, or choose the complete workflow when you are ready to run all stages.
+
+## Repository layout
 
 ```text
 eslin-proteoforge-ai/
+├── assets/
+│   └── images/
+│       └── proteoforge-banner.png
 ├── backend/
 │   ├── main.py
 │   └── modules/
-├── data/          # Local input and working-data location
-├── docs/          # Documentation
-├── frontend/      # Frontend project area
-├── reports/       # Local generated reports
-├── tests/         # Test project area
-├── requirements.txt
+├── data/              # Local working data; do not commit research datasets
+├── docs/              # Project documentation
+├── frontend/          # Frontend project area
+├── reports/           # Local generated reports
+├── tests/             # Test project area
+├── .env.example
+├── .gitignore
+├── CITATION.cff
+├── CONTRIBUTING.md
 ├── LICENSE
-└── README.md
+├── README.md
+├── requirements.txt
+└── SECURITY.md
 ```
 
-Research datasets, private protein structures, ligand libraries, and generated research results should remain local and should not be committed to the public repository.
+The data, reports, and frontend directories are project areas; their presence does not imply that every planned component is already implemented.
 
-## Intended users and applications
+## Scientific limitations
 
-Eslin ProteoForge AI is intended for:
+- Docking scores are computational scoring-function outputs, not measured binding affinities.
+- A predicted pose or geometric contact does not independently prove a chemical interaction.
+- Drug-likeness and ADME estimates do not establish safety, bioavailability, or clinical suitability.
+- Results depend on input structure quality, ligand representation, protonation, preparation choices, and computational settings.
+- No clinically validated prediction capability or experimentally validated machine-learning model is claimed by this README.
+- Computational findings should be reviewed by qualified researchers and validated experimentally where appropriate.
 
-- Bioinformatics and cheminformatics students
-- Computational biology and drug-discovery researchers
-- CADD and structure-based drug-design learners
-- Researchers exploring protein preparation and binding pockets
-- Users learning molecular docking and virtual screening
-- Users studying predicted protein–ligand interactions and preliminary ADME properties
+## Contributing
 
-## Scientific scope and limitations
+Suggestions, bug reports, and workflow feedback are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening an issue. Use the repository's [Issues](https://github.com/Eslin1404/eslin-proteoforge-ai/issues) page for project discussions.
 
-- Molecular docking scores are computational estimates and should not be interpreted as measured binding affinities.
-- A predicted docking pose or geometric contact does not independently establish a specific chemical interaction.
-- Descriptor-based drug-likeness and preliminary ADME estimates do not establish safety, bioavailability, or clinical suitability.
-- Results depend on the quality of the input protein structure, ligand state, protonation, preparation choices, and computational settings.
-- The project does not claim a clinically validated prediction system or an experimentally validated machine-learning model.
-- Computational findings require expert review and appropriate experimental validation.
+Do not upload private research datasets, credentials, personal information, or sensitive files to public issues or pull requests.
 
-## Contributing and feedback
+## Citation
 
-Bug reports, suggestions, and scientific workflow feedback are welcome through [GitHub Issues](https://github.com/Eslin1404/eslin-proteoforge-ai/issues). Include the operating system, Python version, workflow stage, and a reproducible error message when reporting a software issue.
-
-Do not post credentials, private research datasets, personal information, or sensitive files in public issues.
+If you use this software in academic work, please cite it using the metadata in [CITATION.cff](CITATION.cff). GitHub can display this citation information on the repository page.
 
 ## License
 
-This project is distributed under the MIT License. See [LICENSE](LICENSE) for the terms.
+Distributed under the [MIT License](LICENSE).
 
-## Project and developer
+---
 
-**Eslin ProteoForge AI**  
-Developed by **Eslin**  
-*From Protein Structure to Drug Discovery.*
-
-Project repository: https://github.com/Eslin1404/eslin-proteoforge-ai
-
-## Search terms
-
-Eslin ProteoForge AI, ProteoForge AI GitHub, Eslin AI drug discovery, Python drug discovery software, computational drug discovery toolkit, computer-aided drug design, CADD software, structure-based drug design, SBDD, bioinformatics drug discovery, cheminformatics, protein preparation, protein structure analysis, protein binding pocket detection, PubChem compound retrieval, ligand preparation, AutoDock Vina, molecular docking, virtual screening, protein–ligand interaction analysis, RDKit, Meeko, Open Babel, PDBFixer, preliminary ADME screening.
+<p align="center">
+  <strong>Eslin ProteoForge AI</strong><br>
+  Developed by Eslin<br>
+  <a href="https://github.com/Eslin1404">GitHub profile</a> ·
+  <a href="https://github.com/Eslin1404/eslin-proteoforge-ai">Project repository</a> ·
+  <a href="https://github.com/Eslin1404/eslin-proteoforge-ai/issues">Report an issue</a>
+</p>
