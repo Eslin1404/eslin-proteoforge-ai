@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use Eslin ProteoForge AI in your research, please cite this software."
+title: "Eslin ProteoForge AI"
+type: software
+authors:
+  - given-names: Eslin
+repository-code: "https://github.com/Eslin1404/eslin-proteoforge-ai"
+abstract: >-
+  A Python-based computational drug discovery and computer-aided drug design
+  research toolkit covering protein structure workflows, binding-pocket
+  analysis, small-molecule retrieval, ligand preparation, molecular docking,
+  protein-ligand interaction analysis, preliminary ADME screening, and report
+  generation.
+keywords:
+  - computational drug discovery
+  - computer-aided drug design
+  - bioinformatics
+  - cheminformatics
+  - molecular docking
+  - virtual screening
+license: MIT
